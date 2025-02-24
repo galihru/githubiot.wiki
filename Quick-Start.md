@@ -74,4 +74,3 @@ Copy and paste the following snippet into your .yml file. Detail by [IoT GitHub 
 ```
 
 ---
-For more advanced usage patterns, see the [Advanced Usage](Advanced-Usage) page.
