@@ -176,5 +176,6 @@ void loop() {
   delay(3600000); // 1 hour
 }
 ```
+For more advanced usage patterns, see the [Advanced Usage](Advanced-Usage) page.
 
 ---
