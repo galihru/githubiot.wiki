@@ -1,6 +1,7 @@
 ## Wiki Navigation
 
 * **[Home](Home)**
+* **[Quick Start](Quick-Start)**
 * **[Installation Guide](Installation-Guide)**
 * **[API Reference](API-Reference)**
 * **[Usage Examples](Usage-Examples)**
